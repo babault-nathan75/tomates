@@ -41,7 +41,7 @@ export default function AdminUsersPage(){
   <div className="space-y-6">
     <h1 className="text-2xl font-bold">Users</h1>
     <div className="border border-neutral-800 rounded p-3 space-y-2">
-      <div className="font-semibold">Créer</div>
+      <div className="font-semibold">Create</div>
       <input className="border rounded px-3 py-1 bg-black" placeholder="email" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} />
       <input type="password" className="border rounded px-3 py-1 bg-black" placeholder="mot de passe" value={form.password} onChange={e=>setForm({...form,password:e.target.value})} />
       <select className="border rounded px-3 py-1 bg-black" value={form.role} onChange={e=>setForm({...form,role:e.target.value})}>
